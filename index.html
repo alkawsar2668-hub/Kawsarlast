@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARUN ALO RESIDENTIAL SCHOOL & COLLEGE - Online Result Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --royal-blue: #0f295c;
+      --royal-blue-dark: #091a3d;
+      --royal-blue-light: #1e428a;
+      --gold: #d4af37;
+      --gold-light: #f3d56b;
+      --gold-pale: #fdf8e7;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', 'Poppins', sans-serif;
+      background-color: #f4f6fb;
+      color: #1e293b;
+    }
+
+    .font-en {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .font-bn-serif {
+      font-family: 'Tiro Bangla', serif;
+    }
+
+    .royal-header {
+      background: linear-gradient(135deg, var(--royal-blue-dark) 0%, var(--royal-blue) 60%, var(--royal-blue-light) 100%);
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .gold-badge {
+      background: linear-gradient(135deg, #b8860b 0%, var(--gold) 50%, #f3d56b 100%);
+      color: #091a3d;
+    }
+
+    .royal-card {
+      background: #ffffff;
+      border-top: 4px solid var(--royal-blue);
+      box-shadow: 0 10px 25px -5px rgba(15, 41, 92, 0.08), 0 8px 10px -6px rgba(15, 41, 92, 0.04);
+    }
+
+    .gold-border-card {
+      border: 1.5px solid #e6c86e;
+      background: linear-gradient(180deg, #fffdf5 0%, #ffffff 100%);
+    }
+
+    .board-marksheet {
+      background-color: #f4fbf6;
+      background-image:
+        radial-gradient(rgba(16, 102, 56, 0.05) 1px, transparent 0),
+        linear-gradient(135deg, rgba(22, 128, 69, 0.03) 25%, transparent 25%);
+      background-size: 16px 16px, 32px 32px;
+      border: 6px double #146c38;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+      color: #0f291a;
+      position: relative;
+    }
+
+    .board-marksheet::before {
+      content: "ARUN ALO RESIDENTIAL SCHOOL & COLLEGE";
+      position: absolute;
+      top: 52%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(-28deg);
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: rgba(20, 108, 56, 0.055);
+      white-space: nowrap;
+      pointer-events: none;
+      letter-spacing: 2px;
+      z-index: 0;
+    }
+
+    .board-table th, .board-table td {
+      border: 1px solid #1b7a43;
+      padding: 6px 8px;
+    }
+
+    .board-table th {
+      background-color: #d9f0e1;
+      color: #0b4623;
+      font-weight: 700;
+    }
+
+    .grading-mini-table th, .grading-mini-table td {
+      border: 1px solid #1b7a43;
+      padding: 2px 5px;
+      font-size: 10.5px;
+      line-height: 1.25;
+    }
+
+    .grading-mini-table th {
+      background-color: #d9f0e1;
+      color: #0b4623;
+    }
+
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #marksheetPrintArea, #marksheetPrintArea * {
+        visibility: visible;
+      }
+      #marksheetPrintArea {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .board-marksheet {
+        box-shadow: none !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <header class="royal-header text-white py-5 px-4 shadow-lg no-print">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3.5 text-center md:text-left">
+        <div class="w-14 h-14 rounded-full gold-badge flex items-center justify-center shadow-md shrink-0 border-2 border-white">
+          <svg class="w-8 h-8 text-[#091a3d]" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
+          </svg>
+        </div>
+        <div>
+          <span class="inline-block text-[11px] font-en uppercase tracking-widest px-2.5 py-0.5 rounded-full bg-white/15 text-[#f3d56b] font-semibold mb-1">
+            Official Academic Result Portal
+          </span>
+          <h1 class="text-xl sm:text-2xl md:text-3xl font-en font-extrabold tracking-wide text-white leading-tight">
+            ARUN ALO RESIDENTIAL SCHOOL &amp; COLLEGE
+          </h1>
+          <p class="text-xs sm:text-sm text-blue-100 mt-0.5">
+            অরুণ আলো রেসিডেন্সিয়াল স্কুল এন্ড কলেজ • অনলাইন ফলাফল ও প্রমোশন পোর্টাল
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <div class="bg-[#091a3d]/80 border border-[#d4af37]/60 rounded-xl px-3.5 py-2 flex items-center gap-2.5 shadow">
+          <span class="relative flex h-2.5 w-2.5">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+          </span>
+          <div>
+            <div class="text-[10px] uppercase tracking-wider text-blue-200 font-en leading-none">Total Views</div>
+            <div id="liveViewCounter" class="text-base font-en font-bold text-[#f3d56b] leading-tight mt-0.5">0</div>
+          </div>
+        </div>
+
+        <button onclick="toggleAdminModal()" class="gold-badge hover:brightness-105 transition font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow flex items-center gap-1.5 cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+          </svg>
+          <span>Admin</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-6xl w-full mx-auto px-4 py-6 sm:py-8 space-y-6">
+
+    <div id="dbStatusBar" class="no-print flex items-center justify-between text-xs px-3.5 py-2 rounded-lg bg-blue-50 border border-blue-200 text-[#0f295c]">
+      <div class="flex items-center gap-2">
+        <span id="dbDot" class="w-2 h-2 rounded-full bg-amber-500"></span>
+        <span id="dbStatusText">লোড হচ্ছে...</span>
+      </div>
+      <span class="font-en text-[11px] text-slate-500">Academic Session Portal</span>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 no-print">
+
+      <div class="lg:col-span-5 royal-card rounded-2xl p-5 sm:p-6">
+        <div class="flex items-center gap-2.5 mb-4 pb-3 border-b border-slate-100">
+          <div class="w-9 h-9 rounded-lg bg-[#0f295c] text-[#f3d56b] flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="text-lg font-bold text-[#0f295c]">শিক্ষার্থীর ফলাফল খুঁজুন</h2>
+            <p class="text-xs text-slate-500">শ্রেণি ও রোল নম্বর দিয়ে মার্কশিট দেখুন</p>
+          </div>
+        </div>
+
+        <form id="searchForm" onsubmit="handleSearchResult(event)" class="space-y-4">
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">পরীক্ষার নাম (Examination) <span class="text-red-500">*</span></label>
+            <select id="searchExamName" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#0f295c] bg-white">
+              <option value="First Term Examination - 2026">প্রথম সাময়িক পরীক্ষা - ২০২৬ (First Term Examination)</option>
+              <option value="Second Term Examination - 2026">দ্বিতীয় সাময়িক পরীক্ষা - ২০২৬ (Second Term Examination)</option>
+              <option value="Annual Examination - 2026" selected>বার্ষিক পরীক্ষা - ২০২৬ (Annual Examination)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">শ্রেণি নির্বাচন করুন (Class) <span class="text-red-500">*</span></label>
+            <select id="searchClass" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#0f295c] bg-white">
+              <option value="">-- শ্রেণি বাছাই করুন --</option>
+              <option value="Class 6">Class 6 (ষষ্ঠ শ্রেণি)</option>
+              <option value="Class 7">Class 7 (সপ্তম শ্রেণি)</option>
+              <option value="Class 8">Class 8 (অষ্টম শ্রেণি)</option>
+              <option value="Class 9">Class 9 (নবম শ্রেণি)</option>
+              <option value="Class 10">Class 10 (দশম শ্রেণি)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">বর্তমান রোল নম্বর (Roll No) <span class="text-red-500">*</span></label>
+            <input type="text" id="searchRoll" required placeholder="যেমন: 101 বা 1" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-en focus:outline-none focus:border-[#0f295c]" />
+          </div>
+
+          <button type="submit" class="w-full bg-[#0f295c] hover:bg-[#1e428a] text-white font-semibold py-3 rounded-xl shadow-md transition flex items-center justify-center gap-2 cursor-pointer">
+            <svg class="w-5 h-5 text-[#f3d56b]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+            </svg>
+            <span>ফলাফল দেখুন (Get Marksheet)</span>
+          </button>
+        </form>
+
+        <div id="searchErrorMsg" class="hidden mt-4 p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium"></div>
+      </div>
+
+      <div class="lg:col-span-7 gold-border-card rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-amber-200/80">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-lg gold-badge flex items-center justify-center shadow-sm">
+                <svg class="w-5 h-5 text-[#091a3d]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <div>
+                <h2 class="text-lg font-bold text-[#0f295c]">নতুন ক্লাসে রোল ও প্রমোশন নিয়মাবলি</h2>
+                <p class="text-xs text-slate-600">সকল শিক্ষার্থী ও অভিভাবকদের অবগতির জন্য</p>
+              </div>
+            </div>
+            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-amber-100 text-amber-900 border border-amber-300">
+              নোটিশ বোর্ড
+            </span>
+          </div>
+
+          <ul class="space-y-3 text-sm text-slate-700 leading-relaxed">
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-[#0f295c] text-[#f3d56b] text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">১</span>
+              <span><strong>সবার জন্য প্রমোশন:</strong> বার্ষিক পরীক্ষায় পাস বা ফেল নির্বিশেষে সকল শিক্ষার্থী পরবর্তী নতুন শ্রেণিতে প্রমোশন পাবে।</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-[#0f295c] text-[#f3d56b] text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">২</span>
+              <span><strong>পাসকৃত শিক্ষার্থীদের মেধাক্রম:</strong> সকল বিষয়ে পাসকৃত শিক্ষার্থীরা নতুন শ্রেণিতে <strong>প্রথমে রোল নম্বর</strong> পাবে। এক্ষেত্রে প্রথমে <strong>প্রাপ্ত GPA</strong> এবং GPA সমান হলে <strong>মোট প্রাপ্ত নম্বর (Total Marks)</strong> বিবেচনা করা হবে।</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-[#0f295c] text-[#f3d56b] text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">৩</span>
+              <span><strong>অকৃতকার্য (ফেল) শিক্ষার্থীদের রোল নির্ধারণ:</strong> এক বা একাধিক বিষয়ে অকৃতকার্য শিক্ষার্থীরা পাসকৃত শিক্ষার্থীদের <strong>পরের রোলগুলো</strong> পাবে। তাদের নিজেদের মধ্যে যার <strong>মোট নম্বর (Total Marks)</strong> বেশি, সে আগে রোল পাবে।</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-[#0f295c] text-[#f3d56b] text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">৪</span>
+              <span><strong>GPA হিসাব পদ্ধতি:</strong> প্রতিটি বিষয়ে সর্বনিম্ন ৩৩ নম্বর পেলে পাস। যেকোনো একটি আবশ্যিক বিষয়ে ফেল করলে সামগ্রিক ফলাফল <strong>GPA 0.00 (Failed)</strong> হিসেবে গণ্য হবে।</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="mt-5 pt-3 border-t border-amber-200/70 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+          <span>* মার্কশিটেই শিক্ষার্থীর <strong>নতুন শ্রেণির রোল নম্বর</strong> স্পষ্টভাবে উল্লেখ থাকবে।</span>
+          <span class="font-semibold text-[#0f295c]">কর্তৃপক্ষ, অরুণ আলো রেসিডেন্সিয়াল স্কুল এন্ড কলেজ</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="marksheetContainer" class="hidden space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3 bg-white p-3.5 rounded-xl shadow-sm border border-slate-200 no-print">
+        <span class="text-sm font-semibold text-[#0f295c] flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+          একাডেমিক ট্রান্সক্রিপ্ট / মার্কশিট প্রস্তুত
+        </span>
+        <div class="flex items-center gap-2.5">
+          <button onclick="window.print()" class="bg-emerald-700 hover:bg-emerald-800 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-lg shadow flex items-center gap-1.5 cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
+            </svg>
+            <span>Print / Save PDF</span>
+          </button>
+          <button onclick="closeMarksheet()" class="bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-lg cursor-pointer">
+            বন্ধ করুন
+          </button>
+        </div>
+      </div>
+
+      <div id="marksheetPrintArea">
+        <div class="board-marksheet max-w-4xl mx-auto p-5 sm:p-8 rounded-sm font-en">
+          <div class="relative z-10">
+
+            <div class="flex flex-col md:flex-row justify-between items-start gap-4 border-b-2 border-[#146c38] pb-4">
+              <div class="flex-1 text-center md:text-left">
+                <div class="flex flex-col sm:flex-row items-center gap-3">
+                  <div class="w-14 h-14 rounded-full border-2 border-[#146c38] bg-[#e3f5ea] flex items-center justify-center shrink-0">
+                    <svg class="w-8 h-8 text-[#146c38]" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h2 class="text-lg sm:text-xl font-extrabold text-[#0b4623] tracking-wide uppercase">
+                      ARUN ALO RESIDENTIAL SCHOOL &amp; COLLEGE
+                    </h2>
+                    <p class="text-xs font-semibold text-[#1b7a43]">Sadullapur, Gaibandha • Estd. Academic Institution</p>
+                    <div class="inline-block mt-1.5 px-3 py-0.5 bg-[#146c38] text-white text-xs font-bold tracking-wider uppercase rounded-xs">
+                      ACADEMIC TRANSCRIPT / MARKSHEET
+                    </div>
+                  </div>
+                </div>
+                <p id="msExamTitle" class="mt-2 text-xs sm:text-sm font-bold text-[#0f291a] uppercase tracking-wide">
+                  ANNUAL EXAMINATION - 2026
+                </p>
+              </div>
+
+              <div class="w-full md:w-auto shrink-0">
+                <table class="grading-mini-table w-full text-center border-collapse bg-white/80">
+                  <thead>
+                    <tr>
+                      <th>Range of Marks</th>
+                      <th>Letter Grade</th>
+                      <th>Grade Point</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>80 - 100</td><td class="font-bold">A+</td><td>5.00</td></tr>
+                    <tr><td>70 - 79</td><td class="font-bold">A</td><td>4.00</td></tr>
+                    <tr><td>60 - 69</td><td class="font-bold">A-</td><td>3.50</td></tr>
+                    <tr><td>50 - 59</td><td class="font-bold">B</td><td>3.00</td></tr>
+                    <tr><td>40 - 49</td><td class="font-bold">C</td><td>2.00</td></tr>
+                    <tr><td>33 - 39</td><td class="font-bold">D</td><td>1.00</td></tr>
+                    <tr><td>00 - 32</td><td class="font-bold text-red-700">F</td><td>0.00</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 my-4 text-xs sm:text-[13px] bg-white/75 p-3.5 border border-[#1b7a43]">
+              <div class="flex justify-between border-b border-dashed border-emerald-300 pb-1">
+                <span class="font-semibold text-[#146c38]">Name of Student :</span>
+                <span id="msStudentName" class="font-bold text-slate-900 uppercase">--</span>
+              </div>
+              <div class="flex justify-between border-b border-dashed border-emerald-300 pb-1">
+                <span class="font-semibold text-[#146c38]">Class :</span>
+                <span id="msClass" class="font-bold text-slate-900">--</span>
+              </div>
+              <div class="flex justify-between border-b border-dashed border-emerald-300 pb-1">
+                <span class="font-semibold text-[#146c38]">Previous / Exam Roll :</span>
+                <span id="msOldRoll" class="font-bold text-slate-900">--</span>
+              </div>
+              <div class="flex justify-between border-b border-dashed border-emerald-300 pb-1">
+                <span class="font-semibold text-[#146c38]">Result Status :</span>
+                <span id="msStatus" class="font-extrabold">--</span>
+              </div>
+              <div class="flex justify-between border-b border-dashed border-emerald-300 pb-1">
+                <span class="font-semibold text-[#146c38]">Total Marks Obtained :</span>
+                <span id="msTotalMarks" class="font-bold text-slate-900">--</span>
+              </div>
+              <div class="flex justify-between border-b border-dashed border-emerald-300 pb-1">
+                <span class="font-semibold text-[#146c38]">Grade Point Average (GPA) :</span>
+                <span id="msGpa" class="font-extrabold text-[#0b4623] text-sm">--</span>
+              </div>
+              <div class="sm:col-span-2 flex justify-between items-center bg-[#d9f0e1] px-3 py-1.5 rounded-xs border border-[#146c38] mt-1">
+                <span class="font-bold text-[#0b4623] uppercase">Promoted Class &amp; New Roll No :</span>
+                <span id="msNewRoll" class="font-extrabold text-sm sm:text-base text-[#0b4623]">--</span>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="board-table w-full text-xs sm:text-[13px] border-collapse bg-white/85">
+                <thead>
+                  <tr class="text-center">
+                    <th class="w-12">SL</th>
+                    <th class="text-left">Name of Subjects</th>
+                    <th class="w-24">Full Marks</th>
+                    <th class="w-28">Marks Obtained</th>
+                    <th class="w-24">Letter Grade</th>
+                    <th class="w-24">Grade Point</th>
+                  </tr>
+                </thead>
+                <tbody id="msSubjectsBody"></tbody>
+                <tfoot>
+                  <tr class="bg-[#e6f5ec] font-bold text-[#0b4623]">
+                    <td colspan="2" class="text-right">Grand Total &amp; Final GPA :</td>
+                    <td id="msTotalFullMarks" class="text-center">--</td>
+                    <td id="msFooterTotalMarks" class="text-center">--</td>
+                    <td id="msFooterLetterGrade" class="text-center">--</td>
+                    <td id="msFooterGpa" class="text-center text-sm">--</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+
+            <div class="grid grid-cols-2 gap-8 mt-12 pt-4 text-center text-xs font-semibold text-[#0b4623]">
+              <div>
+                <div class="w-40 mx-auto border-t border-[#146c38] pt-1">Class Teacher</div>
+              </div>
+              <div>
+                <div class="w-44 mx-auto border-t border-[#146c38] pt-1">Principal / Head of Institution</div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-2 border-t border-dashed border-[#1b7a43]/60 text-center">
+              <p class="text-[11px] font-en font-semibold tracking-wider text-[#146c38]">
+                System generated by MD AL KAWSAR
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="bg-[#091a3d] text-white border-t-4 border-[#d4af37] py-6 px-4 mt-10 no-print">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <p class="font-en font-bold text-sm text-[#f3d56b]">ARUN ALO RESIDENTIAL SCHOOL &amp; COLLEGE</p>
+        <p class="text-xs text-blue-200 mt-0.5">© 2026 All Rights Reserved • Online Result Management System</p>
+      </div>
+
+      <div class="flex items-center gap-3 bg-[#0f295c] border border-[#d4af37]/70 rounded-2xl px-4 py-2.5 shadow-md">
+        <div class="w-12 h-12 rounded-full border-2 border-[#f3d56b] overflow-hidden bg-[#1e428a] flex items-center justify-center shrink-0">
+          <img
+            src="Kawsar.jpg"
+            alt="MD AL KAWSAR"
+            class="w-full h-full object-cover"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <span class="hidden w-full h-full items-center justify-center font-en font-bold text-sm text-[#f3d56b]">AK</span>
+        </div>
+        <div>
+          <div class="text-[10px] uppercase tracking-wider text-blue-200 font-en">Designed &amp; Developed By</div>
+          <div class="text-sm font-en font-extrabold text-[#f3d56b] tracking-wide">MD AL KAWSAR</div>
+          <div class="text-[11px] text-blue-100">M.Sc. in Mathematics • Result Portal Developer</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="adminModal" class="fixed inset-0 z-50 hidden bg-slate-900/70 backdrop-blur-xs overflow-y-auto p-3 sm:p-6 no-print">
+    <div class="max-w-5xl mx-auto bg-white rounded-2xl shadow-2xl border-t-4 border-[#d4af37] overflow-hidden my-4">
+
+      <div class="bg-[#0f295c] text-white px-5 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="w-3 h-3 rounded-full bg-[#f3d56b]"></span>
+          <h3 class="font-bold text-base sm:text-lg">অ্যাডমিন প্যানেল (Result &amp; Subject Management)</h3>
+        </div>
+        <button onclick="toggleAdminModal()" class="text-blue-200 hover:text-white text-xl font-bold px-2 cursor-pointer">✕</button>
+      </div>
+
+      <div id="adminLoginView" class="p-6 sm:p-10 max-w-md mx-auto">
+        <h4 class="text-lg font-bold text-[#0f295c] mb-1 text-center">অ্যাডমিন লগইন</h4>
+        <p class="text-xs text-slate-500 text-center mb-5">ডাটা এন্ট্রি এবং বিষয় পরিচালনার জন্য লগইন করুন</p>
+        <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Username</label>
+            <input type="text" id="adminUser" required placeholder="admin" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-en" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Password</label>
+            <input type="password" id="adminPass" required placeholder="••••••" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-en" />
+          </div>
+          <button type="submit" class="w-full bg-[#0f295c] hover:bg-[#1e428a] text-white font-semibold py-2.5 rounded-xl shadow cursor-pointer">
+            লগইন করুন
+          </button>
+          <p id="loginError" class="hidden text-xs text-red-600 text-center font-semibold">ভুল ইউজারনেম অথবা পাসওয়ার্ড!</p>
+        </form>
+      </div>
+
+      <div id="adminDashboardView" class="hidden p-4 sm:p-6 space-y-6">
+
+        <div class="flex flex-wrap items-center justify-between gap-3 bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="switchAdminTab('students')" id="tabStudentsBtn" class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-[#0f295c] text-white cursor-pointer">
+              শিক্ষার্থী ও নম্বর এন্ট্রি
+            </button>
+            <button onclick="switchAdminTab('subjects')" id="tabSubjectsBtn" class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-300 cursor-pointer">
+              ক্লাসভিত্তিক বিষয় (Add/Delete)
+            </button>
+          </div>
+          <button onclick="logoutAdmin()" class="text-xs font-semibold text-red-600 hover:underline px-2 py-1 cursor-pointer">
+            লগআউট
+          </button>
+        </div>
+
+        <div id="adminSubjectsTab" class="hidden space-y-4">
+          <div class="gold-border-card p-4 sm:p-5 rounded-xl">
+            <h4 class="font-bold text-[#0f295c] text-base mb-1">ক্লাসভিত্তিক বিষয় যোগ বা বাদ দিন</h4>
+            <p class="text-xs text-slate-600 mb-4">প্রতিটি শ্রেণির জন্য আলাদাভাবে বিষয় যুক্ত বা ডিলিট করতে পারবেন।</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-end">
+              <div class="sm:col-span-4">
+                <label class="block text-xs font-semibold text-slate-700 mb-1">শ্রেণি নির্বাচন</label>
+                <select id="subManageClass" onchange="renderSubjectList()" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm bg-white">
+                  <option value="Class 6">Class 6</option>
+                  <option value="Class 7">Class 7</option>
+                  <option value="Class 8">Class 8</option>
+                  <option value="Class 9">Class 9</option>
+                  <option value="Class 10">Class 10</option>
+                </select>
+              </div>
+              <div class="sm:col-span-4">
+                <label class="block text-xs font-semibold text-slate-700 mb-1">নতুন বিষয়ের নাম</label>
+                <input type="text" id="newSubjectName" placeholder="যেমন: Bangla, Mathematics" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-xs font-semibold text-slate-700 mb-1">পূর্ণমান (Full)</label>
+                <input type="number" id="newSubjectFull" value="100" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm font-en" />
+              </div>
+              <div class="sm:col-span-2">
+                <button onclick="addSubject()" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold py-2 rounded-lg cursor-pointer">
+                  + যোগ করুন
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-5">
+              <h5 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">বর্তমান বিষয়সমূহ:</h5>
+              <div id="subjectChipsContainer" class="flex flex-wrap gap-2"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="adminStudentsTab" class="space-y-6">
+
+          <div class="bg-blue-50/50 border border-blue-200 rounded-xl p-4 sm:p-5">
+            <div class="flex items-center justify-between mb-3">
+              <h4 id="studentFormTitle" class="font-bold text-[#0f295c] text-base">➕ নতুন শিক্ষার্থীর রেজাল্ট যোগ করুন</h4>
+              <button type="button" id="cancelEditBtn" onclick="resetStudentForm()" class="hidden text-xs bg-slate-200 px-2.5 py-1 rounded font-semibold cursor-pointer">
+                Cancel Edit
+              </button>
+            </div>
+
+            <form id="studentForm" onsubmit="saveStudentResult(event)" class="space-y-4">
+              <input type="hidden" id="editStudentId" value="" />
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">পরীক্ষা (Exam) *</label>
+                  <select id="stuExam" required class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm bg-white">
+                    <option value="First Term Examination - 2026">প্রথম সাময়িক পরীক্ষা - ২০২৬</option>
+                    <option value="Second Term Examination - 2026">দ্বিতীয় সাময়িক পরীক্ষা - ২০২৬</option>
+                    <option value="Annual Examination - 2026" selected>বার্ষিক পরীক্ষা - ২০২৬</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">শ্রেণি (Class) *</label>
+                  <select id="stuClass" required onchange="renderDynamicSubjectInputs()" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm bg-white">
+                    <option value="Class 6">Class 6</option>
+                    <option value="Class 7">Class 7</option>
+                    <option value="Class 8">Class 8</option>
+                    <option value="Class 9">Class 9</option>
+                    <option value="Class 10">Class 10</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">বর্তমান রোল (Roll No) *</label>
+                  <input type="text" id="stuRoll" required placeholder="যেমন: 101" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm font-en bg-white" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">শিক্ষার্থীর নাম (Student Name) *</label>
+                  <input type="text" id="stuName" required placeholder="শিক্ষার্থীর পূর্ণ নাম" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm bg-white" />
+                </div>
+              </div>
+
+              <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                <div class="text-xs font-bold text-[#0f295c] mb-2.5">বিষয়ভিত্তিক প্রাপ্ত নম্বর লিখুন:</div>
+                <div id="dynamicSubjectInputs" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3"></div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <div class="w-full sm:w-56">
+                  <label class="block text-xs font-semibold text-slate-700 mb-1">নতুন রোল (ঐচ্ছিক / ম্যানুয়াল)</label>
+                  <input type="text" id="stuManualNewRoll" placeholder="ফাঁকা রাখলে Auto Generate হবে" class="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-xs bg-white" />
+                </div>
+                <button type="submit" class="bg-[#0f295c] hover:bg-[#1e428a] text-white font-semibold text-sm px-6 py-2.5 rounded-xl shadow cursor-pointer">
+                  ডাটা সংরক্ষণ করুন (Save)
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div class="border border-slate-200 rounded-xl p-4 sm:p-5 bg-white space-y-4">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3 border-b border-slate-100">
+              <div>
+                <h4 class="font-bold text-[#0f295c] text-base">সংরক্ষিত শিক্ষার্থীদের তালিকা (<span id="totalStudentCount">0</span> জন)</h4>
+                <p class="text-xs text-slate-500">সব এন্ট্রি শেষে নিচের বাটনে ক্লিক করে শ্রেণিভিত্তিক নতুন রোল তৈরি করুন</p>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2">
+                <select id="adminFilterClass" onchange="renderAdminStudentTable()" class="rounded-lg border border-slate-300 px-3 py-2 text-xs font-semibold bg-slate-50">
+                  <option value="ALL">সকল শ্রেণি (All Classes)</option>
+                  <option value="Class 6">Class 6</option>
+                  <option value="Class 7">Class 7</option>
+                  <option value="Class 8">Class 8</option>
+                  <option value="Class 9">Class 9</option>
+                  <option value="Class 10">Class 10</option>
+                </select>
+
+                <button onclick="autoGenerateNewRolls()" class="gold-badge hover:brightness-105 text-xs font-bold px-3.5 py-2 rounded-lg shadow cursor-pointer">
+                  ⚡ Auto Generate New Rolls
+                </button>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto max-h-96">
+              <table class="w-full text-xs sm:text-sm text-left border-collapse">
+                <thead class="bg-slate-100 text-slate-700 sticky top-0">
+                  <tr>
+                    <th class="p-2.5 border-b">Exam</th>
+                    <th class="p-2.5 border-b">Class</th>
+                    <th class="p-2.5 border-b">Roll</th>
+                    <th class="p-2.5 border-b">Name</th>
+                    <th class="p-2.5 border-b text-center">Total</th>
+                    <th class="p-2.5 border-b text-center">GPA</th>
+                    <th class="p-2.5 border-b text-center">Status</th>
+                    <th class="p-2.5 border-b text-center">New Roll</th>
+                    <th class="p-2.5 border-b text-right">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="adminStudentsTableBody" class="divide-y divide-slate-100"></tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    const FIREBASE_DB_URL = "https://arunalo-result-2026-default-rtdb.firebaseio.com";
+
+    const ADMIN_CREDENTIALS = {
+      user: "admin",
+      pass: "123mim"
+    };
+
+    const DEFAULT_SUBJECTS = {
+      "Class 6": [
+        { name: "Bangla", full: 100 },
+        { name: "English", full: 100 },
+        { name: "Mathematics", full: 100 },
+        { name: "Science", full: 100 },
+        { name: "Bangladesh & Global Studies", full: 100 },
+        { name: "Religion & Moral Education", full: 100 }
+      ],
+      "Class 7": [
+        { name: "Bangla", full: 100 },
+        { name: "English", full: 100 },
+        { name: "Mathematics", full: 100 },
+        { name: "Science", full: 100 },
+        { name: "Bangladesh & Global Studies", full: 100 },
+        { name: "Religion & Moral Education", full: 100 }
+      ],
+      "Class 8": [
+        { name: "Bangla", full: 100 },
+        { name: "English", full: 100 },
+        { name: "Mathematics", full: 100 },
+        { name: "Science", full: 100 },
+        { name: "Bangladesh & Global Studies", full: 100 },
+        { name: "Religion & Moral Education", full: 100 }
+      ],
+      "Class 9": [
+        { name: "Bangla", full: 100 },
+        { name: "English", full: 100 },
+        { name: "Mathematics", full: 100 },
+        { name: "Physics", full: 100 },
+        { name: "Chemistry", full: 100 },
+        { name: "Biology", full: 100 }
+      ],
+      "Class 10": [
+        { name: "Bangla", full: 100 },
+        { name: "English", full: 100 },
+        { name: "Mathematics", full: 100 },
+        { name: "Physics", full: 100 },
+        { name: "Chemistry", full: 100 },
+        { name: "Biology", full: 100 }
+      ]
+    };
+
+    const NEXT_CLASS_MAP = {
+      "Class 6": "Class 7",
+      "Class 7": "Class 8",
+      "Class 8": "Class 9",
+      "Class 9": "Class 10",
+      "Class 10": "SSC Candidate / Passed"
+    };
+
+    let appData = {
+      subjects: JSON.parse(JSON.stringify(DEFAULT_SUBJECTS)),
+      students: [],
+      views: 0
+    };
+
+    const STORAGE_KEY = "arun_alo_result_portal_v1";
+
+    function getCleanFirebaseUrl() {
+      return FIREBASE_DB_URL.trim().replace(/\/+$/, "");
+    }
+
+    function updateStatusIndicator(isOnline, message) {
+      const dot = document.getElementById("dbDot");
+      const text = document.getElementById("dbStatusText");
+      dot.className = isOnline
+        ? "w-2.5 h-2.5 rounded-full bg-emerald-500"
+        : "w-2.5 h-2.5 rounded-full bg-amber-500";
+      text.textContent = message;
+    }
+
+    async function loadAppData() {
+      const fbUrl = getCleanFirebaseUrl();
+      if (fbUrl) {
+        try {
+          const res = await fetch(`${fbUrl}/portalData.json`);
+          if (!res.ok) throw new Error("Firebase fetch failed");
+          const remoteData = await res.json();
+          if (remoteData) {
+            appData.subjects = remoteData.subjects || JSON.parse(JSON.stringify(DEFAULT_SUBJECTS));
+            appData.students = Array.isArray(remoteData.students)
+              ? remoteData.students
+              : (remoteData.students ? Object.values(remoteData.students) : []);
+            appData.views = Number(remoteData.views || 0);
+          }
+          updateStatusIndicator(true, "অনলাইন লাইভ ডাটাবেস যুক্ত (Firebase Connected)");
+        } catch (err) {
+          console.error(err);
+          loadFromLocal();
+          updateStatusIndicator(false, "অফলাইন / লোকাল মোডে চলছে (Firebase সংযোগ চেক করুন)");
+        }
+      } else {
+        loadFromLocal();
+        updateStatusIndicator(false, "লোকাল স্টোরেজ মোড চালু আছে (Firebase URL যুক্ত করলে অনলাইন হবে)");
+      }
+
+      await incrementViewCount();
+      renderAllAdminViews();
+    }
+
+    function loadFromLocal() {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        try {
+          const parsed = JSON.parse(saved);
+          appData.subjects = parsed.subjects || JSON.parse(JSON.stringify(DEFAULT_SUBJECTS));
+          appData.students = parsed.students || [];
+          appData.views = Number(parsed.views || 0);
+        } catch (e) {
+          console.error(e);
+        }
+      }
+    }
+
+    async function saveAppData() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
+      const fbUrl = getCleanFirebaseUrl();
+      if (fbUrl) {
+        try {
+          await fetch(`${fbUrl}/portalData.json`, {
+            method: "PUT",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(appData)
+          });
+        } catch (err) {
+          console.error("Firebase save error:", err);
+          alert("সতর্কতা: অনলাইন ডাটাবেসে সেভ করতে সমস্যা হয়েছে। ইন্টারনেট চেক করুন।");
+        }
+      }
+    }
+
+    async function incrementViewCount() {
+      const sessionFlag = sessionStorage.getItem("arun_alo_viewed");
+      if (!sessionFlag) {
+        appData.views = (Number(appData.views) || 0) + 1;
+        sessionStorage.setItem("arun_alo_viewed", "1");
+        const fbUrl = getCleanFirebaseUrl();
+        if (fbUrl) {
+          try {
+            await fetch(`${fbUrl}/portalData/views.json`, {
+              method: "PUT",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(appData.views)
+            });
+          } catch (e) {}
+        }
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
+      }
+      document.getElementById("liveViewCounter").textContent = appData.views.toLocaleString();
+    }
+
+    function getGradeInfo(marks, fullMarks = 100) {
+      const percentage = (marks / fullMarks) * 100;
+      if (percentage >= 80) return { letter: "A+", point: 5.0 };
+      if (percentage >= 70) return { letter: "A", point: 4.0 };
+      if (percentage >= 60) return { letter: "A-", point: 3.5 };
+      if (percentage >= 50) return { letter: "B", point: 3.0 };
+      if (percentage >= 40) return { letter: "C", point: 2.0 };
+      if (percentage >= 33) return { letter: "D", point: 1.0 };
+      return { letter: "F", point: 0.0 };
+    }
+
+    function getOverallLetterGrade(gpa, passed) {
+      if (!passed || gpa < 1.0) return "F";
+      if (gpa >= 5.0) return "A+";
+      if (gpa >= 4.0) return "A";
+      if (gpa >= 3.5) return "A-";
+      if (gpa >= 3.0) return "B";
+      if (gpa >= 2.0) return "C";
+      return "D";
+    }
+
+    function calculateStudentMetrics(marksList) {
+      let totalObtained = 0;
+      let totalFull = 0;
+      let totalPoints = 0;
+      let hasFailed = false;
+
+      marksList.forEach(item => {
+        const m = Number(item.marks) || 0;
+        const f = Number(item.full) || 100;
+        const g = getGradeInfo(m, f);
+        totalObtained += m;
+        totalFull += f;
+        totalPoints += g.point;
+        if (g.letter === "F") {
+          hasFailed = true;
+        }
+      });
+
+      const count = marksList.length || 1;
+      const rawGpa = hasFailed ? 0.0 : (totalPoints / count);
+      const gpa = Number(rawGpa.toFixed(2));
+      const passed = !hasFailed && marksList.length > 0;
+      const overallGrade = getOverallLetterGrade(gpa, passed);
+
+      return {
+        totalObtained,
+        totalFull,
+        gpa,
+        passed,
+        overallGrade
+      };
+    }
+
+    function handleSearchResult(e) {
+      e.preventDefault();
+      const cls = document.getElementById("searchClass").value.trim();
+      const roll = document.getElementById("searchRoll").value.trim();
+      const examName = document.getElementById("searchExamName").value.trim() || "Annual Examination - 2026";
+      const errBox = document.getElementById("searchErrorMsg");
+
+      errBox.classList.add("hidden");
+
+      const student = appData.students.find(
+        s => s.className === cls &&
+             String(s.roll).trim().toLowerCase() === roll.toLowerCase() &&
+             (!s.examName || s.examName === examName)
+      );
+
+      if (!student) {
+        errBox.textContent = `দুঃখিত! "${examName}"-এ "${cls}" শ্রেণির রোল নম্বর "${roll}"-এর কোনো ফলাফল পাওয়া যায়নি।`;
+        errBox.classList.remove("hidden");
+        document.getElementById("marksheetContainer").classList.add("hidden");
+        return;
+      }
+
+      renderMarksheet(student, student.examName || examName);
+    }
+
+    function renderMarksheet(student, examName) {
+      const metrics = calculateStudentMetrics(student.subjects || []);
+
+      document.getElementById("msExamTitle").textContent = examName;
+      document.getElementById("msStudentName").textContent = student.name;
+      document.getElementById("msClass").textContent = student.className;
+      document.getElementById("msOldRoll").textContent = student.roll;
+
+      const statusEl = document.getElementById("msStatus");
+      if (metrics.passed) {
+        statusEl.textContent = "PASSED (PROMOTED)";
+        statusEl.className = "font-extrabold text-emerald-700";
+      } else {
+        statusEl.textContent = "FAILED (PROMOTED ON CONSIDERATION)";
+        statusEl.className = "font-extrabold text-red-700";
+      }
+
+      document.getElementById("msTotalMarks").textContent = `${metrics.totalObtained} / ${metrics.totalFull}`;
+      document.getElementById("msGpa").textContent = metrics.gpa.toFixed(2);
+
+      const nextClass = NEXT_CLASS_MAP[student.className] || "Next Class";
+      const newRollDisplay = student.newRoll
+        ? `${nextClass} — Roll: ${student.newRoll}`
+        : `${nextClass} — Roll: Pending (Not Generated Yet)`;
+      document.getElementById("msNewRoll").textContent = newRollDisplay;
+
+      const tbody = document.getElementById("msSubjectsBody");
+      tbody.innerHTML = "";
+
+      (student.subjects || []).forEach((sub, idx) => {
+        const g = getGradeInfo(sub.marks, sub.full);
+        const isF = g.letter === "F";
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td class="text-center font-semibold">${idx + 1}</td>
+          <td class="font-medium">${escapeHtml(sub.name)}</td>
+          <td class="text-center">${sub.full}</td>
+          <td class="text-center font-bold ${isF ? 'text-red-700' : ''}">${sub.marks}</td>
+          <td class="text-center font-bold ${isF ? 'text-red-700' : 'text-[#0b4623]'}">${g.letter}</td>
+          <td class="text-center font-semibold ${isF ? 'text-red-700' : ''}">${g.point.toFixed(2)}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      document.getElementById("msTotalFullMarks").textContent = metrics.totalFull;
+      document.getElementById("msFooterTotalMarks").textContent = metrics.totalObtained;
+      document.getElementById("msFooterLetterGrade").textContent = metrics.overallGrade;
+      document.getElementById("msFooterGpa").textContent = metrics.gpa.toFixed(2);
+
+      const container = document.getElementById("marksheetContainer");
+      container.classList.remove("hidden");
+      container.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function closeMarksheet() {
+      document.getElementById("marksheetContainer").classList.add("hidden");
+    }
+
+    let isAdminLoggedIn = false;
+
+    function toggleAdminModal() {
+      const modal = document.getElementById("adminModal");
+      modal.classList.toggle("hidden");
+      if (!modal.classList.contains("hidden") && isAdminLoggedIn) {
+        renderAllAdminViews();
+      }
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const u = document.getElementById("adminUser").value.trim();
+      const p = document.getElementById("adminPass").value.trim();
+      const err = document.getElementById("loginError");
+
+      if (u === ADMIN_CREDENTIALS.user && p === ADMIN_CREDENTIALS.pass) {
+        isAdminLoggedIn = true;
+        err.classList.add("hidden");
+        document.getElementById("adminLoginView").classList.add("hidden");
+        document.getElementById("adminDashboardView").classList.remove("hidden");
+        renderAllAdminViews();
+      } else {
+        err.classList.remove("hidden");
+      }
+    }
+
+    function logoutAdmin() {
+      isAdminLoggedIn = false;
+      document.getElementById("adminDashboardView").classList.add("hidden");
+      document.getElementById("adminLoginView").classList.remove("hidden");
+      document.getElementById("adminPass").value = "";
+    }
+
+    function switchAdminTab(tab) {
+      const stuTab = document.getElementById("adminStudentsTab");
+      const subTab = document.getElementById("adminSubjectsTab");
+      const stuBtn = document.getElementById("tabStudentsBtn");
+      const subBtn = document.getElementById("tabSubjectsBtn");
+
+      if (tab === "students") {
+        stuTab.classList.remove("hidden");
+        subTab.classList.add("hidden");
+        stuBtn.className = "px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-[#0f295c] text-white cursor-pointer";
+        subBtn.className = "px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-300 cursor-pointer";
+        renderDynamicSubjectInputs();
+      } else {
+        subTab.classList.remove("hidden");
+        stuTab.classList.add("hidden");
+        subBtn.className = "px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-[#0f295c] text-white cursor-pointer";
+        stuBtn.className = "px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-300 cursor-pointer";
+        renderSubjectList();
+      }
+    }
+
+    function renderAllAdminViews() {
+      renderSubjectList();
+      renderDynamicSubjectInputs();
+      renderAdminStudentTable();
+    }
+
+    function renderSubjectList() {
+      const cls = document.getElementById("subManageClass").value;
+      const container = document.getElementById("subjectChipsContainer");
+      const list = appData.subjects[cls] || [];
+
+      container.innerHTML = "";
+      if (list.length === 0) {
+        container.innerHTML = `<p class="text-xs text-slate-400">এই শ্রেণিতে এখনো কোনো বিষয় যোগ করা হয়নি।</p>`;
+        return;
+      }
+
+      list.forEach((sub, idx) => {
+        const chip = document.createElement("div");
+        chip.className = "flex items-center gap-2 bg-white border border-slate-300 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-800 shadow-2xs";
+        chip.innerHTML = `
+          <span>${escapeHtml(sub.name)} <span class="text-slate-400">(${sub.full})</span></span>
+          <button onclick="deleteSubject('${cls}', ${idx})" class="text-red-600 hover:text-red-800 font-bold ml-1 cursor-pointer" title="Delete Subject">✕</button>
+        `;
+        container.appendChild(chip);
+      });
+    }
+
+    async function addSubject() {
+      const cls = document.getElementById("subManageClass").value;
+      const nameInput = document.getElementById("newSubjectName");
+      const fullInput = document.getElementById("newSubjectFull");
+
+      const name = nameInput.value.trim();
+      const full = Number(fullInput.value) || 100;
+
+      if (!name) {
+        alert("বিষয়ের নাম লিখুন।");
+        return;
+      }
+
+      if (!appData.subjects[cls]) appData.subjects[cls] = [];
+      appData.subjects[cls].push({ name, full });
+
+      nameInput.value = "";
+      fullInput.value = "100";
+
+      await saveAppData();
+      renderSubjectList();
+      renderDynamicSubjectInputs();
+    }
+
+    async function deleteSubject(cls, index) {
+      if (!confirm("আপনি কি নিশ্চিতভাবে এই বিষয়টি বাদ দিতে চান?")) return;
+      appData.subjects[cls].splice(index, 1);
+      await saveAppData();
+      renderSubjectList();
+      renderDynamicSubjectInputs();
+    }
+
+    function renderDynamicSubjectInputs(existingMarks = null) {
+      const cls = document.getElementById("stuClass").value;
+      const container = document.getElementById("dynamicSubjectInputs");
+      const subjects = appData.subjects[cls] || [];
+
+      container.innerHTML = "";
+      if (subjects.length === 0) {
+        container.innerHTML = `<p class="text-xs text-red-600 col-span-full">এই শ্রেণিতে কোনো বিষয় নেই। প্রথমে "ক্লাসভিত্তিক বিষয়" ট্যাব থেকে বিষয় যোগ করুন।</p>`;
+        return;
+      }
+
+      subjects.forEach(sub => {
+        let val = "";
+        if (existingMarks) {
+          const found = existingMarks.find(m => m.name === sub.name);
+          if (found) val = found.marks;
+        }
+        const div = document.createElement("div");
+        div.innerHTML = `
+          <label class="block text-xs font-medium text-slate-700 mb-1">${escapeHtml(sub.name)} <span class="text-slate-400">(Full: ${sub.full})</span></label>
+          <input
+            type="number"
+            min="0"
+            max="${sub.full}"
+            step="0.5"
+            required
+            data-sub-name="${escapeHtml(sub.name)}"
+            data-sub-full="${sub.full}"
+            value="${val}"
+            placeholder="0 - ${sub.full}"
+            class="stu-mark-input w-full rounded-lg border border-slate-300 px-3 py-1.5 text-sm font-en focus:border-[#0f295c] focus:outline-none"
+          />
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    async function saveStudentResult(e) {
+      e.preventDefault();
+      const editId = document.getElementById("editStudentId").value;
+      const examName = document.getElementById("stuExam").value;
+      const className = document.getElementById("stuClass").value;
+      const roll = document.getElementById("stuRoll").value.trim();
+      const name = document.getElementById("stuName").value.trim();
+      const manualNewRoll = document.getElementById("stuManualNewRoll").value.trim();
+
+      const markInputs = document.querySelectorAll(".stu-mark-input");
+      if (markInputs.length === 0) {
+        alert("এই শ্রেণিতে কোনো বিষয় যুক্ত নেই!");
+        return;
+      }
+
+      const subjectsData = [];
+      markInputs.forEach(inp => {
+        subjectsData.push({
+          name: inp.getAttribute("data-sub-name"),
+          full: Number(inp.getAttribute("data-sub-full")) || 100,
+          marks: Number(inp.value) || 0
+        });
+      });
+
+      const duplicate = appData.students.find(
+        s => s.className === className &&
+             (s.examName || "Annual Examination - 2026") === examName &&
+             String(s.roll).toLowerCase() === roll.toLowerCase() &&
+             s.id !== editId
+      );
+      if (duplicate) {
+        alert(`এই শ্রেণিতে (${className}) রোল নম্বর "${roll}" ইতিমধ্যে সংরক্ষিত আছে!`);
+        return;
+      }
+
+      if (editId) {
+        const idx = appData.students.findIndex(s => s.id === editId);
+        if (idx !== -1) {
+          appData.students[idx] = {
+            ...appData.students[idx],
+            examName,
+            className,
+            roll,
+            name,
+            subjects: subjectsData,
+            newRoll: manualNewRoll || appData.students[idx].newRoll || ""
+          };
+        }
+      } else {
+        appData.students.push({
+          id: "stu_" + Date.now() + "_" + Math.random().toString(36).slice(2, 6),
+          examName,
+          className,
+          roll,
+          name,
+          subjects: subjectsData,
+          newRoll: manualNewRoll || ""
+        });
+      }
+
+      await saveAppData();
+      resetStudentForm();
+      renderAdminStudentTable();
+    }
+
+    function editStudent(id) {
+      const stu = appData.students.find(s => s.id === id);
+      if (!stu) return;
+
+      document.getElementById("editStudentId").value = stu.id;
+      document.getElementById("stuExam").value = stu.examName || "Annual Examination - 2026";
+      document.getElementById("stuClass").value = stu.className;
+      document.getElementById("stuRoll").value = stu.roll;
+      document.getElementById("stuName").value = stu.name;
+      document.getElementById("stuManualNewRoll").value = stu.newRoll || "";
+
+      renderDynamicSubjectInputs(stu.subjects);
+
+      document.getElementById("studentFormTitle").textContent = "✏️ শিক্ষার্থীর তথ্য এডিট করুন";
+      document.getElementById("cancelEditBtn").classList.remove("hidden");
+      document.getElementById("studentForm").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function resetStudentForm() {
+      document.getElementById("editStudentId").value = "";
+      document.getElementById("stuRoll").value = "";
+      document.getElementById("stuName").value = "";
+      document.getElementById("stuManualNewRoll").value = "";
+      document.getElementById("studentFormTitle").textContent = "➕ নতুন শিক্ষার্থীর রেজাল্ট যোগ করুন";
+      document.getElementById("cancelEditBtn").classList.add("hidden");
+      renderDynamicSubjectInputs();
+    }
+
+    async function deleteStudent(id) {
+      if (!confirm("আপনি কি নিশ্চিতভাবে এই শিক্ষার্থীর ডাটা ডিলিট করতে চান?")) return;
+      appData.students = appData.students.filter(s => s.id !== id);
+      await saveAppData();
+      renderAdminStudentTable();
+    }
+
+    async function autoGenerateNewRolls() {
+      if (appData.students.length === 0) {
+        alert("রোল জেনারেট করার জন্য কোনো শিক্ষার্থী পাওয়া যায়নি।");
+        return;
+      }
+
+      const classes = [...new Set(appData.students.map(s => s.className))];
+
+      classes.forEach(cls => {
+        const classStudents = appData.students.filter(s => s.className === cls);
+
+        const enriched = classStudents.map(s => ({
+          student: s,
+          metrics: calculateStudentMetrics(s.subjects || [])
+        }));
+
+        const passedList = enriched
+          .filter(item => item.metrics.passed)
+          .sort((a, b) => {
+            if (b.metrics.gpa !== a.metrics.gpa) return b.metrics.gpa - a.metrics.gpa;
+            if (b.metrics.totalObtained !== a.metrics.totalObtained) return b.metrics.totalObtained - a.metrics.totalObtained;
+            return Number(a.student.roll) - Number(b.student.roll);
+          });
+
+        const failedList = enriched
+          .filter(item => !item.metrics.passed)
+          .sort((a, b) => {
+            if (b.metrics.totalObtained !== a.metrics.totalObtained) return b.metrics.totalObtained - a.metrics.totalObtained;
+            return Number(a.student.roll) - Number(b.student.roll);
+          });
+
+        const combined = [...passedList, ...failedList];
+        combined.forEach((item, idx) => {
+          item.student.newRoll = String(idx + 1);
+        });
+      });
+
+      await saveAppData();
+      renderAdminStudentTable();
+      alert("সকল শ্রেণির প্রমোশন ও নতুন রোল সফলভাবে তৈরি হয়েছে!");
+    }
+
+    function renderAdminStudentTable() {
+      const filterCls = document.getElementById("adminFilterClass").value;
+      const tbody = document.getElementById("adminStudentsTableBody");
+
+      const filtered = filterCls === "ALL"
+        ? appData.students
+        : appData.students.filter(s => s.className === filterCls);
+
+      document.getElementById("totalStudentCount").textContent = filtered.length;
+      tbody.innerHTML = "";
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="9" class="p-6 text-center text-slate-400 text-xs">
+              এখনো কোনো শিক্ষার্থীর ডাটা যোগ করা হয়নি। ওপরের ফর্ম থেকে যোগ করুন।
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
+      filtered.forEach(stu => {
+        const m = calculateStudentMetrics(stu.subjects || []);
+        const tr = document.createElement("tr");
+        tr.className = "hover:bg-slate-50";
+        const shortExam = (stu.examName || "Annual").split(" ")[0];
+        tr.innerHTML = `
+          <td class="p-2.5 text-xs font-semibold text-[#0f295c]">${escapeHtml(shortExam)}</td>
+          <td class="p-2.5 font-medium">${escapeHtml(stu.className)}</td>
+          <td class="p-2.5 font-en font-bold">${escapeHtml(stu.roll)}</td>
+          <td class="p-2.5 font-medium">${escapeHtml(stu.name)}</td>
+          <td class="p-2.5 text-center font-en">${m.totalObtained}</td>
+          <td class="p-2.5 text-center font-en font-bold">${m.gpa.toFixed(2)}</td>
+          <td class="p-2.5 text-center">
+            <span class="px-2 py-0.5 rounded-full text-[11px] font-bold ${m.passed ? 'bg-emerald-100 text-emerald-800' : 'bg-red-100 text-red-700'}">
+              ${m.passed ? 'Pass' : 'Fail'}
+            </span>
+          </td>
+          <td class="p-2.5 text-center font-en font-bold text-[#0f295c]">${stu.newRoll || '-'}</td>
+          <td class="p-2.5 text-right space-x-2 whitespace-nowrap">
+            <button onclick="editStudent('${stu.id}')" class="text-blue-700 hover:underline font-semibold cursor-pointer">Edit</button>
+            <button onclick="deleteStudent('${stu.id}')" class="text-red-600 hover:underline font-semibold cursor-pointer">Delete</button>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    window.addEventListener("DOMContentLoaded", loadAppData);
+  </script>
+</body>
+</html>
